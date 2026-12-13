@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-13T19:13:24.451Z",
+  "total": 1995,
+  "added": [],
+  "removed": [],
+  "priceChanged": [
+   {
+    "id": 9722473414958,
+    "model": "MONA-FR",
+    "from": 32.5,
+    "to": 29.95
+   }
+  ],
+  "newlyOnSale": []
+ },
+ {
   "date": "2026-12-10T19:50:45.884Z",
   "total": 1995,
   "added": [],
